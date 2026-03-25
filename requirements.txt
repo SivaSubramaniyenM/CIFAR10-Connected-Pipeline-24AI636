@@ -1,0 +1,16 @@
+# CIFAR-10 Connected Pipeline — 24AI636 DL Project
+# Generated from Colab runtime
+# Install: pip install -r requirements.txt
+
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+numpy==2.0.2
+matplotlib==3.10.0
+seaborn==0.13.2
+scikit-learn==1.6.1
+scikit-image==0.25.2
+# onnx — version not found, install manually
+# onnxruntime — version not found, install manually
+# onnxscript — version not found, install manually
+gradio==5.50.0
+Pillow==11.3.0
